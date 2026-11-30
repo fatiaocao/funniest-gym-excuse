@@ -15,7 +15,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const LINE =
-  "I can't make the gym today — my smartwatch just congratulated me on hitting my step goal, and I refuse to make a liar of the only one who believes in me.";
+  "I can't make the gym today — my smartwatch already congratulated me on hitting my step goal, and I refuse to make a liar of the only one who believes in me.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(outDir, { recursive: true });
